@@ -406,6 +406,162 @@ These are illustrative assumptions, to be tuned per client:
   - The workers who pay the price for weak offline quality are the least forgiving users. Test on ₹8,000–₹10,000 Android phones in real low-signal sites before scaling.
 - **Platform dependence.** Voice AI (Sarvam/Bhashini) is cloud-only today. AR vendors are consolidating and exiting. Design to swap providers easily.\[18\]
 
+# Field Service Management: Research Fact Sheet
+
+*Compiled 1 December 2026. Prices are list prices from vendor pages and may differ by region and contract.*
+
+---
+
+## 1. Global FSM market size and growth
+
+| Source | Base | Forecast | CAGR |
+|---|---|---|---|
+| **MarketsandMarkets** (Nov 2025) | USD 5.10 bn (2025); USD 4.52 bn (2024) | USD 9.17 bn (2030) | 12.5% (2025–2030) |
+| **Grand View Research** (Oct 2023, older) | USD 4.43 bn (2022) | USD 11.78 bn (2030) | 13.3% (2023–2030) |
+
+- **Recommended headline:** MarketsandMarkets, because it is newer and covers 2025–2030.
+- MarketsandMarkets also puts India at about USD 340 m (2025), rising to about USD 726 m (2030) at a 16.4% CAGR.
+- Top vendors named by MarketsandMarkets: Oracle, Microsoft, Salesforce, IFS, SAP, Infor, Trimble, Comarch, OverIT and PTC.
+
+**Sources:**
+- [MarketsandMarkets – FSM Market](https://www.marketsandmarkets.com/Market-Reports/field-service-management-market-209977425.html)
+- [DestinationCRM summary (5 Nov 2025)](https://www.destinationcrm.com/Articles/CRM-News/CRM-Across-the-Wire/Field-Service-Management-Market-to-Be-Worth-%249.17-billion-by-2030-172293.aspx)
+- [MarketsandMarkets – India FSM](https://www.marketsandmarkets.com/Market-Reports/geography/field-service-management-market/India)
+- [Grand View Research via GII](https://giiresearch.com/report/grvi1376238-field-service-management-market-size-share-trends.html)
+
+---
+
+## 2. Deskless workforce and frontline frustration
+
+**Size**
+- About **2.7 billion** deskless workers, roughly **80%** of the global workforce (World Economic Forum, Oct 2025).
+- Microsoft cites a Gartner estimate of 2.7 billion frontline workers, more than twice the number of desk-based workers.
+
+**Workvivo (by Zoom) "The Frontline Gap" report, June 2025**
+- Survey of **7,550 frontline workers** in Q1 2025, run with research firm TrendCandy.
+- **About two-thirds** are frustrated with the platforms their employer provides, saying they are designed for office staff. *(Best stat for the argument.)*
+- **42%** rate leadership communication as poor.
+- **46%** don't know who their CEO is.
+- Only **13%** see a clear path to advancement.
+- **1 in 5** say they have never been recognised for their work.
+- **87%** feel disconnected, or feel company culture doesn't apply to them.
+
+**Sources:**
+- [WEF – Beyond the desk: How AI is transforming the frontline workforce](https://www.weforum.org/stories/2025/10/ai-frontline-workforce)
+- [Microsoft – frontline productivity blog](https://www.microsoft.com/en-us/ai/blog/product/copilot/page/14)
+- [Workvivo – Frontline Gap report launch](https://www.workvivo.com/blog/frontline-gap-report-launch/)
+- [BenefitsPRO coverage](https://www.benefitspro.com/2025/06/12/new-report-reveals-87-feel-excluded-from-company-culture)
+- [Chain Store Age coverage](https://chainstoreage.com/survey-only-13-frontline-workers-see-career-progression-path)
+- [UNLEASH coverage](https://www.unleash.ai/employee-experience-and-engagement/the-frontline-is-so-disconnected-46-dont-even-know-who-their-ceo-is-finds-workvivo/)
+
+---
+
+## 3. Competitor pricing (USD, per user per month, billed annually)
+
+| Licence | Salesforce Field Service | Microsoft Dynamics 365 Field Service |
+|---|---|---|
+| Technician | **$175** | **$105** (full Field Service licence) |
+| Dispatcher | $175 | Included in the $105 licence |
+| Contractor | **$55**, or $22 per login | **$50** (Field Service Contractor) |
+| Contractor Plus | **$80**, or $32 per login | — |
+| Bundles | Field Service Plus $230; Agentforce 1 Field Service $650 | — |
+
+**Salesforce notes**
+- Unlimited Edition: Dispatcher and Technician are $330; Field Service Plus is $380.
+- The **US** pricing page has been restructured. It now lists only **Contractor Plus ($80)** for contractors, plus new tiers: **Field Service+ Core $250**, **Field Service+ Advanced $450** and **Field Service Max $650**. The standalone $55 Contractor row now appears only on regional pages (India and Asia-Pacific, for example). State which page you are quoting.
+
+**Microsoft notes**
+- India prices: ₹8,735 (Field Service) and ₹4,160 (Contractor), with GST extra.
+- The Contractor licence was introduced in January 2024 to give external technicians a limited set of features.
+
+**Sources:**
+- [Salesforce – Field Service pricing (US)](https://www.salesforce.com/service/field-service-management/pricing/)
+- [Salesforce – Field Service pricing (India)](https://www.salesforce.com/in/service/field-service-management/pricing/)
+- [Microsoft – Dynamics 365 Field Service pricing (US)](https://www.microsoft.com/en-us/dynamics-365/products/field-service/pricing)
+- [Microsoft – Dynamics 365 Field Service pricing (India)](https://www.microsoft.com/en-in/dynamics-365/products/field-service/pricing)
+
+---
+
+## 4. Analyst view: Gartner
+
+> **Correction:** There is **no 2025 Gartner Magic Quadrant for Field Service Management.** Gartner now publishes an unranked **Market Guide for FSM** instead (31 March 2025 and 28 July 2026). A Market Guide does not rank or position vendors.
+
+**Last Magic Quadrant for FSM: 24 October 2022** (Jim Robinson, Leif-Olof Wallin). Vendor announcements confirm these Leaders:
+- **IFS**: highest for ability to execute and furthest for completeness of vision
+- **Oracle**: Leader for a 9th consecutive report
+- **Salesforce**
+- **Microsoft**: Leader for a 3rd consecutive year
+
+**2025 alternatives, if a recent ranking is needed**
+- **ISG Buyers Guide for FSM (March 2025):** ServiceNow rated highest overall, followed by Salesforce and Oracle.
+- **IDC MarketScape: AI-Enabled FSM Applications 2025:** SAP and ServiceNow, among others, were named Leaders.
+
+**Sources:**
+- [Gartner – Market Guide for FSM (2025)](https://www.gartner.com/en/documents/6311147)
+- [Gartner – Market Guide for FSM (2026)](https://www.gartner.com/en/documents/8182629)
+- [IFS – 2022 MQ Leader](https://www.ifs.com/de/insights/news/ifs-positioned-highest-on-ability-to-execute-and-furthest-in-the-2022-gartner-magic-quadrant)
+- [Oracle – 2022 MQ Leader](https://blogs.oracle.com/cx/post/gartner-magic-quadrant-field-service-2022-oracle-named-a-leader)
+- [Salesforce – 2022 MQ](https://salesforce.com/ap/form/pdf/gartner-mq-fsm)
+- [Microsoft – 2022 MQ Leader](https://cloudblogs.microsoft.com/dynamics365/?p=176728)
+- [ISG 2025 Buyers Guide (BusinessWire)](https://www.businesswire.com/news/home/20250331928626/en)
+- [SAP – IDC MarketScape 2025](https://news.sap.com/?p=238589)
+
+---
+
+## 5. Rules on tracking workers in Europe
+
+**Amazon France Logistique: €32 million fine (CNIL)**
+- The decision was dated 27 December 2023 and made public on 23 January 2024.
+- The CNIL found the system for monitoring employee activity and performance "excessively intrusive".
+- Problems included indicators tracking scanner inactivity ("idle time"), monitoring that could measure activity to the second, and keeping indicator data for 31 days.
+- The fine was about 3% of Amazon France Logistique's annual turnover.
+- *Caveat: this case concerned **warehouse handheld scanners**, not GPS. Use it as a proportionality example.*
+
+**Vehicle geolocation (closer to field-service tracking)**
+- In November 2023 the CNIL issued **ten sanctions** under its simplified procedure, totalling **€97,000**. They focused on geolocation of company vehicles and video surveillance of employees.
+- One case involved **continuous vehicle tracking that employees could not switch off during breaks**. The lesson: employees must be able to pause geolocation during breaks.
+- **CNIL guidance:** vehicle geolocation may **not** be used to monitor speed limits, to control employees continuously, or to calculate working time. It is generally not justified where an employee is free to organise their own travel.
+
+**Takeaway for the product:** collect location only during working hours and for jobs, let employees pause it during breaks, keep data for a limited time, and never use it to compute working time.
+
+**Sources:**
+- [CNIL – Amazon France Logistique €32m](https://cnil.fr/en/employee-monitoring-cnil-fined-amazon-france-logistique-eu32-million)
+- [Ashurst analysis](https://www.ashurst.com/en/insights/the-cnil-fined-amazon-france-logistique-32-million-for-excessive-employee-monitoring)
+- [BCLP analysis](https://www.bclplaw.com/en-US/events-insights-news/employee-monitoring-lessons-from-cnils-eur-32m-fine-againt-amazon-france-logistique.html)
+- [CNIL – ten new sanctions (geolocation)](https://www.cnil.fr/en/cnil-issues-ten-new-sanctions-under-its-simplified-procedure)
+- [Syrenis summary of CNIL sanctions](https://syrenis.com/resources/cnil-ten-new-sanctions/)
+- [Alerion Avocats on vehicle geolocation guidance](https://www.alerionavocats.com/en/wp-json/wp/v2/posts/13957)
+
+---
+
+## 6. Client companies' field workforces
+
+| Company | Fact | Source |
+|---|---|---|
+| **NBN Co** | About **1,800 technicians** work in the field on NBN Co's behalf on any one day, mostly through delivery partners and subcontractors. NBN also runs its own technical field force and announced **130 new field technicians** in a regional recruitment push. | [iTnews – audit of tech pay](https://www.itnews.com.au/news/nbn-co-calls-audit-of-field-technician-pay-565144); [iTnews – 130 technicians](https://www.itnews.com.au/news/nbn-co-to-add-130-field-service-technicians-590608) |
+| **Rentokil Initial** | About **63,400 colleagues** (Annual Report 2025). It calls itself a route-based business in which skilled technicians visit customer sites regularly. The first Terminix branch integration alone covered **58 branches and about 1,000 service technicians**. *No published group-wide technician total was found.* | [Rentokil Annual Report 2025](https://www.rentokil.com/dam/jcr%3Aaa4a7c26-89fc-4ddd-95bb-a24f3f7986ff/Rentokil%20Initial%20RBR%202023.2025-09-09-15-55-07.pdf); [Modern Slavery Statement 2025](https://www.rentokil-initial.com/~/media/Files/R/Rentokil/documents/responsible-delivery/gender-pay-and-modern-slavery/Modern%20Slavery%20Statement%202025.pdf); [2024 results (SEC 6-K)](https://www.sec.gov/Archives/edgar/data/930157/000165495425002335/a5862z.htm) |
+| **BHP** | **90,000+ employees and contractors** worldwide (BHP careers page). The BHP Mitsubishi Alliance coal business alone had **about 9,000 employees and contractors** in FY2025. | [BHP – People (ES)](https://www.bhp.com/es/sustainability/people); [BMA Modern Slavery Statement FY2025](https://modernslaveryregister.gov.au/statements/u3f7OpbVKWlm43z/pdf) |
+| **Siemens** | The Smart Infrastructure service organisation has **7,500+ service technicians plus 2,000 subcontractors**, serving about 250,000 customers and over 1 million buildings. It is also a Dynamics 365 Field Service customer. *(2020 figure.)* | [Microsoft customer story – Siemens SI](https://customers.microsoft.com/en-us/story/814362-siemens-manufacturing-dynamics-365-field-service) |
+| **Kärcher** | **5,000+ service technicians** across 182+ countries including partners, of which about **1,000 are its own technicians** in 60+ branches. | [Kärcher – Repair service (CA)](https://www.kaercher.com/ca/support/services/professional-services/repair-service.html); [Kärcher – Repair service (MY)](https://www.kaercher.com/my/en/services/professional/repair-service-c3971) |
+
+---
+
+## 8. AR and remote assist: Dynamics 365 Remote Assist retirement
+
+- **Confirmed: end of support on 31 December 2026** for both Dynamics 365 Remote Assist and Dynamics 365 Guides.
+- No new subscriptions or renewals after **1 November 2025**.
+- After 31 December 2026: no security updates, no bug fixes and no technical support.
+- Both products depend on HoloLens headsets, which are no longer manufactured. Microsoft points existing users to **Teams mobile with spatial annotations** and offers no full replacement.
+- *As of 1 Dec 2026 this is **30 days away**. Microsoft's Field Service pricing page still lists "Access to Dynamics 365 Remote Assist" as an included feature.*
+
+**Sources:**
+- [Microsoft Learn – Guides and Remote Assist end of support](https://learn.microsoft.com/en-us/lifecycle/announcements/dynamics-365-guides-remote-assist-end-of-support)
+- [Microsoft Learn – Buy Guides (retirement notice)](https://learn.microsoft.com/en-ie/dynamics365/mixed-reality/guides/buy-guides)
+- [Directions on Microsoft analysis (Jan 2026)](https://www.directionsonmicrosoft.com/reports/dynamics-365-retiring-guides-and-remote-assist-move-before-dec-2026/)
+- [Gestisoft – Remote Assist timeline](https://www.gestisoft.com/en/blog/dynamics-365-remote-assist)
+
+
+
 ## Sources
 
 1. [Field Service Management Market worth \$9.17 billion by 2030](https://www.prnewswire.com/news-releases/field-service-management-market-worth-9-17-billion-by-2030--marketsandmarkets-302605176.html)
