@@ -459,118 +459,118 @@ You need **6–12 months of clean consumption data** per client. Phase 1 serial 
 
 ## Sources
 
-1. [seclore](https://www.seclore.com/fundamentals/dpdp-rules-2025-compliance-guide/)
-2. [namoid](https://namoid.in/blog/dpdp-rules-2025-notified)
-3. [corpusjurislegal](https://www.corpusjurislegal.com/resources/legal-updates/dpdp-rules-notification-2026)
-4. [vratex](https://www.vratex.com/dpdp-act/dpdp-rules-2025-timeline)
-5. [kryptomindz](https://kryptomindz.com/blogs/dpdp-act-timeline-and-compliance-deadlines/)
-6. [tcsa](https://www.tcsa.in/resources/dpdp-rules-2025-implementation-roadmap)
-7. [sap](https://community.sap.com/t5/supply-chain-management-blog-posts-by-sap/sap-service-and-asset-manager-2511-2-now-available-what-s-new/ba-p/14458231)
-8. [salesforce](https://www.salesforce.com/ap/service/field-service-management/ai/pricing/)
-9. [themaximoguys](https://themaximoguys.ai/blog/mas-assist-current-capabilities-2026)
-10. [aiproducts](https://aiproducts.in/blog/sarvam-ai-2026-what-indian-businesses-can-use/)
-11. [marktechpost](https://www.marktechpost.com/2026/09/26/sarvam-ai-releases-saaras-v4-a-speech-to-text-model-for-all-22-indian-languages-and-global-english/)
-12. [smallest](https://smallest.ai/blog/sarvam-ai-speech-to-text-pricing)
-13. [riverborn](https://riverborn.com/research/bangla-speech-to-text-benchmark)
-14. [github](https://github.com/aaronified/fluenough/issues/1004)
-15. [huggingface](https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual)
-16. [indiaai](https://aikosh.indiaai.gov.in/home/models/details/aibharat_indicconformer.html)
-17. [github](https://github.com/vimora-studio/voice-models/releases/tag/sherpa-onnx-indicconformer-kn-ctc-int8)
-18. [indiafutureai](https://indiafutureai.com/blog/bhashini-is-developed-by-mwwgh4sr/)
-19. [Wikipedia](https://en.wikipedia.org/wiki/Sarvam_AI)
-20. [google](https://developers.google.com/ml-kit/genai/prompt/android)
-21. [android](https://developer.android.com/blog/posts/ml-kit-s-prompt-api-unlock-custom-on-device-gemini-nano-experiences)
-22. [googleblog](https://android-developers.googleblog.com/2026/07/android-on-device-inference.html)
-23. [newly](https://newly.app/guides/on-device-ai-mobile-apps)
-24. [eurokommerz](https://eurokommerz.at/blog/ultralytics-yolo-licence-agpl-enterprise/)
-25. [ultralytics](https://www.ultralytics.com/blog/is-yolo-free-for-commercial-use)
-26. [simuletic](https://simuletic.com/guides/yolo-licence-vs-dataset-licence)
-27. [savant-ai](https://savant-ai.io/blog/yolo-commercial-licensing/)
-28. [robotinaction](https://robotinaction.tech/yolo-license.html)
-29. [dynamicssquare](https://www.dynamicssquare.com/products/microsoft-dynamics-365/mixed-reality/)
-30. [uctoday](https://uctoday.com/what-do-this-weeks-xr-moves-mean-for-workplace-buyers)
-31. [licensingschool](https://www.licensingschool.co.uk/licensing-blog/2025/11/17/dynamics-365-guides-and-dynamics-365-remote-assist-retirement/)
-32. [vsight](https://vsight.io/vuforia-chalk-alternative/)
-33. [forasoft](https://www.forasoft.com/learn/ai-for-video-engineering/articles-ai/webrtc-ai-apis-100ms-video-sdk-conferencing)
-34. [videosdk](https://www.videosdk.live/blog/100ms-alternative)
-35. [forasoft](https://www.forasoft.com/blog/article/video-conferencing-app-cost)
-36. [videosdk](https://www.videosdk.live/blog/blog/10-best-video-calling-apis)
-37. [apis](https://apis.io/providers/100ms-live/)
-38. [incorpx](https://www.incorpx.io/clra-labour-license)
-39. [ninerole](https://ninerole.com/resources/clra-compliance-osh-code)
-40. [factohr](https://factohr.com/occupational-safety-health-and-working-conditions-code/)
-41. [khanals](https://khanals.in/guides/contract-labour-registration-and-licence/)
-42. [akinolabs](https://akinolabs.com/resources/learn/contract-labour-compliance-india)
-43. [veritect](https://veritect.ai/osh-whs-law/osh-code-2020-framework-phased-rollout)
-44. [rizing](https://www.rizing.com/blogs/sap-service-asset-manager-ssam-modern-workforce)
-45. [didit](https://didit.me/blog/digilocker-api/)
-46. [scribd](https://www.scribd.com/document/1029880599/KYC-Vendor-Pricing-Report)
-47. [maximo-users](https://www.maximo-users.net/articles/ibm-maximo-mobile-field-technicians-2026/)
-48. [vsight](https://vsight.io/dynamics-365-remote-assist-alternative/)
-49. [sapinsider](https://sapinsider.org/blogs/accrete-sap-field-service-asset-management/)
-50. [arkyn](https://www.arkyn.io/blog/sap-autonomous-enterprise-explained)
-51. [salesforce](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/release-notes/summer26-release-in-a-box.pdf)
-52. [maximosecrets](https://maximosecrets.com/2025/07/06/new-features-in-mas-90-and-91/)
-53. [timefold](https://timefold.ai/solver)
-54. [timefold](https://timefold.ai/blog/new-open-source-solver-python)
-55. [github](https://github.com/timefoldai/timefold-solver)
-56. [timefold](https://timefold.ai/blog?74030560_page=8)
-57. [timefold](https://docs.timefold.ai/timefold-solver/latest/frequently-asked-questions)
-58. [idealogic](https://idealogic.io/blog/ai-route-optimization)
-59. [honeywell](https://honeywell.com/us/en/press/2018/06/connected-worker-honeywell-improves-safety-performance-by-making-it-fast-and-easy-to-connect-portable-multi-gas-detectors)
-60. [electrogasmonitors](https://www.electrogasmonitors.com/project/honeywell-bw-connect/)
-61. [honeywell](https://automation.honeywell.com/us/en/products/gas-and-flame-detection/portables/single-gas/honeywell-bw-solo-single-gas-detector)
-62. [honeywell](https://www.honeywell.com/us/en/solutions/measurement-and-control/gas-detection/portable-gas-detection)
-63. [reliamag](https://reliamag.com/topics/guides/best-portable-gas-detectors)
-64. [windowsforum](https://windowsforum.com/news/enterprise-xr-in-2026-dynamics-365-app-shutdown-smart-glasses-risks-and-training-advances.453906/)
-65. [ptc](https://community.ptc.com/vuforia-chalk-220)
-66. [vr-expert](https://vr-expert.com/software/teamviewer-assist-ar/)
-67. [thegeeksclub](https://www.thegeeksclub.com/platforms/teamviewer-frontline/)
-68. [forasoft](https://www.forasoft.com/blog/article/remote-visual-assistance-software)
-69. [legitquest](https://www.legitquest.com/act/insecticides-rules-1971/9717)
-70. [indiankanoon](https://indiankanoon.org/doc/146814531/)
-71. [advocatekhoj](https://www.advocatekhoj.com/library/rules/insecticides/10.php)
-72. [keralaagriculture](https://keralaagriculture.gov.in/wp-content/uploads/2021/04/Forms-Fertilisers.pdf)
-73. [indiamart](https://www.indiamart.com/pestmortem-india/about-us.html)
-74. [gogreen](https://gogreen.ind.in/Specialized_Service/Fumigation_Services)
-75. [business-standard](https://www.business-standard.com/industry/agriculture/pesticides-management-bill-should-not-foster-license-raj-stifle-research-industry-125120400942_1.html)
-76. [downtoearth](https://www.downtoearth.org.in/environment/pesticides-management-bill-2025-revised-draft-but-old-gaps-remain)
-77. [vajiramandravi](https://vajiramandravi.com/current-affairs/pesticides-management-bill/)
-78. [Wikipedia](https://en.wikipedia.org/wiki/Occupational_Safety,_Health_and_Working_Conditions_Code,_2020)
-79. [astraviseservices](https://astraviseservices.com/insights/contract-labour-on-the-factory-floor-thresholds-principal-employer-liability-and-what-the-osh-and-industrial-relations-codes-actually-changed/)
+1. seclore — https://www.seclore.com/fundamentals/dpdp-rules-2025-compliance-guide/
+2. namoid — https://namoid.in/blog/dpdp-rules-2025-notified
+3. corpusjurislegal — https://www.corpusjurislegal.com/resources/legal-updates/dpdp-rules-notification-2026
+4. vratex — https://www.vratex.com/dpdp-act/dpdp-rules-2025-timeline
+5. kryptomindz — https://kryptomindz.com/blogs/dpdp-act-timeline-and-compliance-deadlines/
+6. tcsa — https://www.tcsa.in/resources/dpdp-rules-2025-implementation-roadmap
+7. sap — https://community.sap.com/t5/supply-chain-management-blog-posts-by-sap/sap-service-and-asset-manager-2511-2-now-available-what-s-new/ba-p/14458231
+8. salesforce — https://www.salesforce.com/ap/service/field-service-management/ai/pricing/
+9. themaximoguys — https://themaximoguys.ai/blog/mas-assist-current-capabilities-2026
+10. aiproducts — https://aiproducts.in/blog/sarvam-ai-2026-what-indian-businesses-can-use/
+11. marktechpost — https://www.marktechpost.com/2026/09/26/sarvam-ai-releases-saaras-v4-a-speech-to-text-model-for-all-22-indian-languages-and-global-english/
+12. smallest — https://smallest.ai/blog/sarvam-ai-speech-to-text-pricing
+13. riverborn — https://riverborn.com/research/bangla-speech-to-text-benchmark
+14. github — https://github.com/aaronified/fluenough/issues/1004
+15. huggingface — https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual
+16. indiaai — https://aikosh.indiaai.gov.in/home/models/details/aibharat_indicconformer.html
+17. github — https://github.com/vimora-studio/voice-models/releases/tag/sherpa-onnx-indicconformer-kn-ctc-int8
+18. indiafutureai — https://indiafutureai.com/blog/bhashini-is-developed-by-mwwgh4sr/
+19. Wikipedia — https://en.wikipedia.org/wiki/Sarvam_AI
+20. google — https://developers.google.com/ml-kit/genai/prompt/android
+21. android — https://developer.android.com/blog/posts/ml-kit-s-prompt-api-unlock-custom-on-device-gemini-nano-experiences
+22. googleblog — https://android-developers.googleblog.com/2026/07/android-on-device-inference.html
+23. newly — https://newly.app/guides/on-device-ai-mobile-apps
+24. eurokommerz — https://eurokommerz.at/blog/ultralytics-yolo-licence-agpl-enterprise/
+25. ultralytics — https://www.ultralytics.com/blog/is-yolo-free-for-commercial-use
+26. simuletic — https://simuletic.com/guides/yolo-licence-vs-dataset-licence
+27. savant-ai — https://savant-ai.io/blog/yolo-commercial-licensing/
+28. robotinaction — https://robotinaction.tech/yolo-license.html
+29. dynamicssquare — https://www.dynamicssquare.com/products/microsoft-dynamics-365/mixed-reality/
+30. uctoday — https://uctoday.com/what-do-this-weeks-xr-moves-mean-for-workplace-buyers
+31. licensingschool — https://www.licensingschool.co.uk/licensing-blog/2025/11/17/dynamics-365-guides-and-dynamics-365-remote-assist-retirement/
+32. vsight — https://vsight.io/vuforia-chalk-alternative/
+33. forasoft — https://www.forasoft.com/learn/ai-for-video-engineering/articles-ai/webrtc-ai-apis-100ms-video-sdk-conferencing
+34. videosdk — https://www.videosdk.live/blog/100ms-alternative
+35. forasoft — https://www.forasoft.com/blog/article/video-conferencing-app-cost
+36. videosdk — https://www.videosdk.live/blog/blog/10-best-video-calling-apis
+37. apis — https://apis.io/providers/100ms-live/
+38. incorpx — https://www.incorpx.io/clra-labour-license
+39. ninerole — https://ninerole.com/resources/clra-compliance-osh-code
+40. factohr — https://factohr.com/occupational-safety-health-and-working-conditions-code/
+41. khanals — https://khanals.in/guides/contract-labour-registration-and-licence/
+42. akinolabs — https://akinolabs.com/resources/learn/contract-labour-compliance-india
+43. veritect — https://veritect.ai/osh-whs-law/osh-code-2020-framework-phased-rollout
+44. rizing — https://www.rizing.com/blogs/sap-service-asset-manager-ssam-modern-workforce
+45. didit — https://didit.me/blog/digilocker-api/
+46. scribd — https://www.scribd.com/document/1029880599/KYC-Vendor-Pricing-Report
+47. maximo-users — https://www.maximo-users.net/articles/ibm-maximo-mobile-field-technicians-2026/
+48. vsight — https://vsight.io/dynamics-365-remote-assist-alternative/
+49. sapinsider — https://sapinsider.org/blogs/accrete-sap-field-service-asset-management/
+50. arkyn — https://www.arkyn.io/blog/sap-autonomous-enterprise-explained
+51. salesforce — https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/release-notes/summer26-release-in-a-box.pdf
+52. maximosecrets — https://maximosecrets.com/2025/07/06/new-features-in-mas-90-and-91/
+53. timefold — https://timefold.ai/solver
+54. timefold — https://timefold.ai/blog/new-open-source-solver-python
+55. github — https://github.com/timefoldai/timefold-solver
+56. timefold — https://timefold.ai/blog?74030560_page=8
+57. timefold — https://docs.timefold.ai/timefold-solver/latest/frequently-asked-questions
+58. idealogic — https://idealogic.io/blog/ai-route-optimization
+59. honeywell — https://honeywell.com/us/en/press/2018/06/connected-worker-honeywell-improves-safety-performance-by-making-it-fast-and-easy-to-connect-portable-multi-gas-detectors
+60. electrogasmonitors — https://www.electrogasmonitors.com/project/honeywell-bw-connect/
+61. honeywell — https://automation.honeywell.com/us/en/products/gas-and-flame-detection/portables/single-gas/honeywell-bw-solo-single-gas-detector
+62. honeywell — https://www.honeywell.com/us/en/solutions/measurement-and-control/gas-detection/portable-gas-detection
+63. reliamag — https://reliamag.com/topics/guides/best-portable-gas-detectors
+64. windowsforum — https://windowsforum.com/news/enterprise-xr-in-2026-dynamics-365-app-shutdown-smart-glasses-risks-and-training-advances.453906/
+65. ptc — https://community.ptc.com/vuforia-chalk-220
+66. vr-expert — https://vr-expert.com/software/teamviewer-assist-ar/
+67. thegeeksclub — https://www.thegeeksclub.com/platforms/teamviewer-frontline/
+68. forasoft — https://www.forasoft.com/blog/article/remote-visual-assistance-software
+69. legitquest — https://www.legitquest.com/act/insecticides-rules-1971/9717
+70. indiankanoon — https://indiankanoon.org/doc/146814531/
+71. advocatekhoj — https://www.advocatekhoj.com/library/rules/insecticides/10.php
+72. keralaagriculture — https://keralaagriculture.gov.in/wp-content/uploads/2021/04/Forms-Fertilisers.pdf
+73. indiamart — https://www.indiamart.com/pestmortem-india/about-us.html
+74. gogreen — https://gogreen.ind.in/Specialized_Service/Fumigation_Services
+75. business-standard — https://www.business-standard.com/industry/agriculture/pesticides-management-bill-should-not-foster-license-raj-stifle-research-industry-125120400942_1.html
+76. downtoearth — https://www.downtoearth.org.in/environment/pesticides-management-bill-2025-revised-draft-but-old-gaps-remain
+77. vajiramandravi — https://vajiramandravi.com/current-affairs/pesticides-management-bill/
+78. Wikipedia — https://en.wikipedia.org/wiki/Occupational_Safety,_Health_and_Working_Conditions_Code,_2020
+79. astraviseservices — https://astraviseservices.com/insights/contract-labour-on-the-factory-floor-thresholds-principal-employer-liability-and-what-the-osh-and-industrial-relations-codes-actually-changed/
 
 ### Phase 1 section sources
 
-- P1-1. [PowerSync — Licensing & Terms Overview](https://www.powersync.com/legal/overview)
-- P1-2. [PowerSync — Feature status (Swift and Kotlin SDKs GA)](https://docs.powersync.com/resources/feature-status.md)
-- P1-3. [PowerSync — Pricing](https://powersync.com/pricing)
-- P1-4. [Couchbase Mobile — Editions compared](https://www.couchbase.com/products/editions/mobile/)
-- P1-5. [Couchbase — Community Edition License Agreement](https://www.couchbase.com/community-license-agreement)
-- P1-6. [Ditto — SDK v5 announcement](https://ditto.com/blog/ditto-sdk-v5)
-- P1-7. [Ditto — Cloud sync pricing](https://ditto.com/pricing/cloud-sync)
-- P1-8. [Truepic — Capture (Lens SDK)](https://truepic.com/capture)
-- P1-9. [Content Authenticity Initiative — C2PA Android example app](https://opensource.contentauthenticity.org/docs/sdk-repos/c2pa-android-example/)
-- P1-10. [Google — Pixel and Android C2PA Content Credentials](https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/)
-- P1-11. [Android Developers — Create and monitor geofences](https://developer.android.com/training/location/geofencing)
-- P1-12. [Apple Developer Forums — CLMonitor condition limit](https://developer.apple.com/forums/thread/731294)
-- P1-13. [Radar — Pricing](https://radar.com/pricing)
-- P1-14. [Radar — Fraud detection docs](https://docs.radar.com/geofencing/fraud)
-- P1-15. [Google Play — SMS and Call Log permissions policy](https://support.google.com/googleplay/android-developer/answer/16558241)
-- P1-16. [WhatsApp template pricing in India (Meta rate card, Oct 2026)](https://www.useinvent.com/whatsapp-pricing/india)
-- P1-17. [Meta — Authentication-international rates](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/authentication-international-rates)
-- P1-18. [eChai — MSG91 pricing (checked Nov 2026)](https://echai.ventures/explore/tools/msg91)
-- P1-19. [Message Central — SMS OTP pricing in India 2026](https://www.messagecentral.com/blog/sms-otp-pricing-india)
-- P1-20. [eChai — SMS marketing in India (DLT, Twilio price)](https://echai.ventures/explore/sms-marketing)
-- P1-21. [Scandit — Barcode scanning](https://www.scandit.com/jp/products/barcode-scanning/)
-- P1-22. [Scanbot — Scanbot SDK vs ML Kit](https://scanbot.io/scanbot-sdk-vs-ml-kit-barcode-scanner/)
-- P1-23. [DEV — Best barcode scanners for your app](https://dev.to/patty-1984/2025-the-best-barcode-scanners-for-your-app-30hk)
-- P1-24. [Gumlet — Pricing update 2026](https://www.gumlet.com/blog/gumlet-pricing-update-2026/)
-- P1-25. [Gumlet — Gumlet vs VdoCipher](https://www.gumlet.com/learn/gumlet-vs-vdocipher/)
-- P1-26. [VdoCipher — Gumlet alternative (plans and features)](https://www.vdocipher.com/gumlet-alternative/)
-- P1-27. [Gumlet — Video hosting pricing models (Bunny, Cloudflare Stream)](https://www.gumlet.com/learn/scalable-storage-video-hosting-wistia-alternatives/)
-- P1-28. [Metabase — Metabase vs Superset for embedded analytics](https://www.metabase.com/articles/metabase-vs-superset-embedded-analytics)
-- P1-29. [Metabase — License](https://metabase.com/license)
-- P1-30. [DEV — Metabase pricing teardown 2026](https://dev.to/beton/metabase-pricing-teardown-2026-59a7)
-- P1-31. [WZ-IT — Open-source Power BI alternatives (licences)](https://wz-it.com/en/blog/power-bi-alternative-open-source/)
-- P1-32. [Prometheus Group — Mobile EAM (ePAS)](https://www.prometheusgroup.com/mobile)
-- P1-33. [SafetyCulture — Remote worker apps (SHEQSY pricing)](https://safetyculture.com/apps/remote-worker-app)
+- P1-1. PowerSync — Licensing & Terms Overview — https://www.powersync.com/legal/overview
+- P1-2. PowerSync — Feature status (Swift and Kotlin SDKs GA) — https://docs.powersync.com/resources/feature-status.md
+- P1-3. PowerSync — Pricing — https://powersync.com/pricing
+- P1-4. Couchbase Mobile — Editions compared — https://www.couchbase.com/products/editions/mobile/
+- P1-5. Couchbase — Community Edition License Agreement — https://www.couchbase.com/community-license-agreement
+- P1-6. Ditto — SDK v5 announcement — https://ditto.com/blog/ditto-sdk-v5
+- P1-7. Ditto — Cloud sync pricing — https://ditto.com/pricing/cloud-sync
+- P1-8. Truepic — Capture (Lens SDK) — https://truepic.com/capture
+- P1-9. Content Authenticity Initiative — C2PA Android example app — https://opensource.contentauthenticity.org/docs/sdk-repos/c2pa-android-example/
+- P1-10. Google — Pixel and Android C2PA Content Credentials — https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/
+- P1-11. Android Developers — Create and monitor geofences — https://developer.android.com/training/location/geofencing
+- P1-12. Apple Developer Forums — CLMonitor condition limit — https://developer.apple.com/forums/thread/731294
+- P1-13. Radar — Pricing — https://radar.com/pricing
+- P1-14. Radar — Fraud detection docs — https://docs.radar.com/geofencing/fraud
+- P1-15. Google Play — SMS and Call Log permissions policy — https://support.google.com/googleplay/android-developer/answer/16558241
+- P1-16. WhatsApp template pricing in India (Meta rate card, Oct 2026) — https://www.useinvent.com/whatsapp-pricing/india
+- P1-17. Meta — Authentication-international rates — https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/authentication-international-rates
+- P1-18. eChai — MSG91 pricing (checked Nov 2026) — https://echai.ventures/explore/tools/msg91
+- P1-19. Message Central — SMS OTP pricing in India 2026 — https://www.messagecentral.com/blog/sms-otp-pricing-india
+- P1-20. eChai — SMS marketing in India (DLT, Twilio price) — https://echai.ventures/explore/sms-marketing
+- P1-21. Scandit — Barcode scanning — https://www.scandit.com/jp/products/barcode-scanning/
+- P1-22. Scanbot — Scanbot SDK vs ML Kit — https://scanbot.io/scanbot-sdk-vs-ml-kit-barcode-scanner/
+- P1-23. DEV — Best barcode scanners for your app — https://dev.to/patty-1984/2025-the-best-barcode-scanners-for-your-app-30hk
+- P1-24. Gumlet — Pricing update 2026 — https://www.gumlet.com/blog/gumlet-pricing-update-2026/
+- P1-25. Gumlet — Gumlet vs VdoCipher — https://www.gumlet.com/learn/gumlet-vs-vdocipher/
+- P1-26. VdoCipher — Gumlet alternative (plans and features) — https://www.vdocipher.com/gumlet-alternative/
+- P1-27. Gumlet — Video hosting pricing models (Bunny, Cloudflare Stream) — https://www.gumlet.com/learn/scalable-storage-video-hosting-wistia-alternatives/
+- P1-28. Metabase — Metabase vs Superset for embedded analytics — https://www.metabase.com/articles/metabase-vs-superset-embedded-analytics
+- P1-29. Metabase — License — https://metabase.com/license
+- P1-30. DEV — Metabase pricing teardown 2026 — https://dev.to/beton/metabase-pricing-teardown-2026-59a7
+- P1-31. WZ-IT — Open-source Power BI alternatives (licences) — https://wz-it.com/en/blog/power-bi-alternative-open-source/
+- P1-32. Prometheus Group — Mobile EAM (ePAS) — https://www.prometheusgroup.com/mobile
+- P1-33. SafetyCulture — Remote worker apps (SHEQSY pricing) — https://safetyculture.com/apps/remote-worker-app
